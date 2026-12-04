@@ -18,5 +18,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0383-ransom-note](https://github.com/animeshsameer/LeetCode/tree/master/0383-ransom-note) |
 | [3884-first-matching-character-from-both-ends](https://github.com/animeshsameer/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
+## Hash Table
+|  |
+| ------- |
+| [0383-ransom-note](https://github.com/animeshsameer/LeetCode/tree/master/0383-ransom-note) |
+## Counting
+|  |
+| ------- |
+| [0383-ransom-note](https://github.com/animeshsameer/LeetCode/tree/master/0383-ransom-note) |
 <!---LeetCode Topics End-->
