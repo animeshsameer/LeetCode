@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0385-mini-parser](https://github.com/animeshsameer/LeetCode/tree/master/0385-mini-parser) |
+| [0386-lexicographical-numbers](https://github.com/animeshsameer/LeetCode/tree/master/0386-lexicographical-numbers) |
 | [2097-valid-arrangement-of-pairs](https://github.com/animeshsameer/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
 ## Graph Theory
 |  |
@@ -89,4 +90,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/animeshsameer/LeetCode/tree/master/2301-match-substring-after-replacement) |
+## Trie
+|  |
+| ------- |
+| [0386-lexicographical-numbers](https://github.com/animeshsameer/LeetCode/tree/master/0386-lexicographical-numbers) |
 <!---LeetCode Topics End-->
