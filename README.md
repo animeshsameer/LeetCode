@@ -22,11 +22,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/animeshsameer/LeetCode/tree/master/0383-ransom-note) |
 | [0385-mini-parser](https://github.com/animeshsameer/LeetCode/tree/master/0385-mini-parser) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/animeshsameer/LeetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2301-match-substring-after-replacement](https://github.com/animeshsameer/LeetCode/tree/master/2301-match-substring-after-replacement) |
 | [3884-first-matching-character-from-both-ends](https://github.com/animeshsameer/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Hash Table
 |  |
 | ------- |
 | [0383-ransom-note](https://github.com/animeshsameer/LeetCode/tree/master/0383-ransom-note) |
+| [2301-match-substring-after-replacement](https://github.com/animeshsameer/LeetCode/tree/master/2301-match-substring-after-replacement) |
 ## Counting
 |  |
 | ------- |
@@ -37,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0384-shuffle-an-array](https://github.com/animeshsameer/LeetCode/tree/master/0384-shuffle-an-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/animeshsameer/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/animeshsameer/LeetCode/tree/master/2256-minimum-average-difference) |
+| [2301-match-substring-after-replacement](https://github.com/animeshsameer/LeetCode/tree/master/2301-match-substring-after-replacement) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -82,4 +85,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0385-mini-parser](https://github.com/animeshsameer/LeetCode/tree/master/0385-mini-parser) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/animeshsameer/LeetCode/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->
