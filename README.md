@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0385-mini-parser](https://github.com/animeshsameer/LeetCode/tree/master/0385-mini-parser) |
 | [0387-first-unique-character-in-a-string](https://github.com/animeshsameer/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 | [0388-longest-absolute-file-path](https://github.com/animeshsameer/LeetCode/tree/master/0388-longest-absolute-file-path) |
+| [0389-find-the-difference](https://github.com/animeshsameer/LeetCode/tree/master/0389-find-the-difference) |
 | [1844-replace-all-digits-with-characters](https://github.com/animeshsameer/LeetCode/tree/master/1844-replace-all-digits-with-characters) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/animeshsameer/LeetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2301-match-substring-after-replacement](https://github.com/animeshsameer/LeetCode/tree/master/2301-match-substring-after-replacement) |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0383-ransom-note](https://github.com/animeshsameer/LeetCode/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/animeshsameer/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
+| [0389-find-the-difference](https://github.com/animeshsameer/LeetCode/tree/master/0389-find-the-difference) |
 | [2301-match-substring-after-replacement](https://github.com/animeshsameer/LeetCode/tree/master/2301-match-substring-after-replacement) |
 ## Counting
 |  |
@@ -113,5 +115,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0389-find-the-difference](https://github.com/animeshsameer/LeetCode/tree/master/0389-find-the-difference) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/animeshsameer/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0389-find-the-difference](https://github.com/animeshsameer/LeetCode/tree/master/0389-find-the-difference) |
 <!---LeetCode Topics End-->
