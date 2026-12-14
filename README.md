@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0384-shuffle-an-array](https://github.com/animeshsameer/LeetCode/tree/master/0384-shuffle-an-array) |
 | [0390-elimination-game](https://github.com/animeshsameer/LeetCode/tree/master/0390-elimination-game) |
+| [0391-perfect-rectangle](https://github.com/animeshsameer/LeetCode/tree/master/0391-perfect-rectangle) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/animeshsameer/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Recursion
 |  |
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/animeshsameer/LeetCode/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/animeshsameer/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/animeshsameer/LeetCode/tree/master/0389-find-the-difference) |
+| [0391-perfect-rectangle](https://github.com/animeshsameer/LeetCode/tree/master/0391-perfect-rectangle) |
 | [2301-match-substring-after-replacement](https://github.com/animeshsameer/LeetCode/tree/master/2301-match-substring-after-replacement) |
 ## Counting
 |  |
@@ -47,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0384-shuffle-an-array](https://github.com/animeshsameer/LeetCode/tree/master/0384-shuffle-an-array) |
+| [0391-perfect-rectangle](https://github.com/animeshsameer/LeetCode/tree/master/0391-perfect-rectangle) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/animeshsameer/LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/animeshsameer/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/animeshsameer/LeetCode/tree/master/2256-minimum-average-difference) |
@@ -127,4 +130,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/animeshsameer/LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
+## Geometry
+|  |
+| ------- |
+| [0391-perfect-rectangle](https://github.com/animeshsameer/LeetCode/tree/master/0391-perfect-rectangle) |
+## Sweep Line
+|  |
+| ------- |
+| [0391-perfect-rectangle](https://github.com/animeshsameer/LeetCode/tree/master/0391-perfect-rectangle) |
 <!---LeetCode Topics End-->
