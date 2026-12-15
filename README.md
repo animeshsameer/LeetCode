@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0384-shuffle-an-array](https://github.com/animeshsameer/LeetCode/tree/master/0384-shuffle-an-array) |
 | [0391-perfect-rectangle](https://github.com/animeshsameer/LeetCode/tree/master/0391-perfect-rectangle) |
+| [1992-find-all-groups-of-farmland](https://github.com/animeshsameer/LeetCode/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/animeshsameer/LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/animeshsameer/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/animeshsameer/LeetCode/tree/master/2256-minimum-average-difference) |
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0385-mini-parser](https://github.com/animeshsameer/LeetCode/tree/master/0385-mini-parser) |
 | [0386-lexicographical-numbers](https://github.com/animeshsameer/LeetCode/tree/master/0386-lexicographical-numbers) |
 | [0388-longest-absolute-file-path](https://github.com/animeshsameer/LeetCode/tree/master/0388-longest-absolute-file-path) |
+| [1992-find-all-groups-of-farmland](https://github.com/animeshsameer/LeetCode/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/animeshsameer/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
 ## Graph Theory
 |  |
@@ -129,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/animeshsameer/LeetCode/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/animeshsameer/LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Geometry
 |  |
@@ -138,4 +141,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0391-perfect-rectangle](https://github.com/animeshsameer/LeetCode/tree/master/0391-perfect-rectangle) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/animeshsameer/LeetCode/tree/master/1992-find-all-groups-of-farmland) |
 <!---LeetCode Topics End-->
