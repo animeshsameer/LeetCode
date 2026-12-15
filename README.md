@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0392-is-subsequence](https://github.com/animeshsameer/LeetCode/tree/master/0392-is-subsequence) |
 | [3884-first-matching-character-from-both-ends](https://github.com/animeshsameer/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/animeshsameer/LeetCode/tree/master/3983-subsequence-after-one-replacement) |
 ## String
@@ -27,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/animeshsameer/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 | [0388-longest-absolute-file-path](https://github.com/animeshsameer/LeetCode/tree/master/0388-longest-absolute-file-path) |
 | [0389-find-the-difference](https://github.com/animeshsameer/LeetCode/tree/master/0389-find-the-difference) |
+| [0392-is-subsequence](https://github.com/animeshsameer/LeetCode/tree/master/0392-is-subsequence) |
 | [1844-replace-all-digits-with-characters](https://github.com/animeshsameer/LeetCode/tree/master/1844-replace-all-digits-with-characters) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/animeshsameer/LeetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2301-match-substring-after-replacement](https://github.com/animeshsameer/LeetCode/tree/master/2301-match-substring-after-replacement) |
@@ -91,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0392-is-subsequence](https://github.com/animeshsameer/LeetCode/tree/master/0392-is-subsequence) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/animeshsameer/LeetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/animeshsameer/LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Greedy
