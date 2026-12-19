@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0390-elimination-game](https://github.com/animeshsameer/LeetCode/tree/master/0390-elimination-game) |
+| [0394-decode-string](https://github.com/animeshsameer/LeetCode/tree/master/0394-decode-string) |
 ## Two Pointers
 |  |
 | ------- |
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0388-longest-absolute-file-path](https://github.com/animeshsameer/LeetCode/tree/master/0388-longest-absolute-file-path) |
 | [0389-find-the-difference](https://github.com/animeshsameer/LeetCode/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/animeshsameer/LeetCode/tree/master/0392-is-subsequence) |
+| [0394-decode-string](https://github.com/animeshsameer/LeetCode/tree/master/0394-decode-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/animeshsameer/LeetCode/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/animeshsameer/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/animeshsameer/LeetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -119,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0385-mini-parser](https://github.com/animeshsameer/LeetCode/tree/master/0385-mini-parser) |
 | [0388-longest-absolute-file-path](https://github.com/animeshsameer/LeetCode/tree/master/0388-longest-absolute-file-path) |
+| [0394-decode-string](https://github.com/animeshsameer/LeetCode/tree/master/0394-decode-string) |
 ## String Matching
 |  |
 | ------- |
