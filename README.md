@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0392-is-subsequence](https://github.com/animeshsameer/LeetCode/tree/master/0392-is-subsequence) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/animeshsameer/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/animeshsameer/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/animeshsameer/LeetCode/tree/master/3983-subsequence-after-one-replacement) |
 ## String
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/animeshsameer/LeetCode/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/animeshsameer/LeetCode/tree/master/0392-is-subsequence) |
 | [1844-replace-all-digits-with-characters](https://github.com/animeshsameer/LeetCode/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/animeshsameer/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/animeshsameer/LeetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2301-match-substring-after-replacement](https://github.com/animeshsameer/LeetCode/tree/master/2301-match-substring-after-replacement) |
 | [3884-first-matching-character-from-both-ends](https://github.com/animeshsameer/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
@@ -53,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0384-shuffle-an-array](https://github.com/animeshsameer/LeetCode/tree/master/0384-shuffle-an-array) |
 | [0391-perfect-rectangle](https://github.com/animeshsameer/LeetCode/tree/master/0391-perfect-rectangle) |
 | [0393-utf-8-validation](https://github.com/animeshsameer/LeetCode/tree/master/0393-utf-8-validation) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/animeshsameer/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/animeshsameer/LeetCode/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/animeshsameer/LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/animeshsameer/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
