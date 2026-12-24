@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/animeshsameer/LeetCode/tree/master/0319-bulb-switcher) |
 | [0384-shuffle-an-array](https://github.com/animeshsameer/LeetCode/tree/master/0384-shuffle-an-array) |
 | [0390-elimination-game](https://github.com/animeshsameer/LeetCode/tree/master/0390-elimination-game) |
 | [0391-perfect-rectangle](https://github.com/animeshsameer/LeetCode/tree/master/0391-perfect-rectangle) |
@@ -186,4 +187,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/animeshsameer/LeetCode/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/animeshsameer/LeetCode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
