@@ -109,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0392-is-subsequence](https://github.com/animeshsameer/LeetCode/tree/master/0392-is-subsequence) |
+| [0397-integer-replacement](https://github.com/animeshsameer/LeetCode/tree/master/0397-integer-replacement) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/animeshsameer/LeetCode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/animeshsameer/LeetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/animeshsameer/LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -118,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0397-integer-replacement](https://github.com/animeshsameer/LeetCode/tree/master/0397-integer-replacement) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/animeshsameer/LeetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/animeshsameer/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Prefix Sum
@@ -154,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0389-find-the-difference](https://github.com/animeshsameer/LeetCode/tree/master/0389-find-the-difference) |
 | [0393-utf-8-validation](https://github.com/animeshsameer/LeetCode/tree/master/0393-utf-8-validation) |
+| [0397-integer-replacement](https://github.com/animeshsameer/LeetCode/tree/master/0397-integer-replacement) |
 ## Matrix
 |  |
 | ------- |
@@ -191,4 +194,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/animeshsameer/LeetCode/tree/master/0319-bulb-switcher) |
+## Memoization
+|  |
+| ------- |
+| [0397-integer-replacement](https://github.com/animeshsameer/LeetCode/tree/master/0397-integer-replacement) |
 <!---LeetCode Topics End-->
