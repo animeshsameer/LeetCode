@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/animeshsameer/LeetCode/tree/master/0392-is-subsequence) |
 | [0394-decode-string](https://github.com/animeshsameer/LeetCode/tree/master/0394-decode-string) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/animeshsameer/LeetCode/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
+| [0402-remove-k-digits](https://github.com/animeshsameer/LeetCode/tree/master/0402-remove-k-digits) |
 | [1844-replace-all-digits-with-characters](https://github.com/animeshsameer/LeetCode/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/animeshsameer/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/animeshsameer/LeetCode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
@@ -130,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0397-integer-replacement](https://github.com/animeshsameer/LeetCode/tree/master/0397-integer-replacement) |
+| [0402-remove-k-digits](https://github.com/animeshsameer/LeetCode/tree/master/0402-remove-k-digits) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/animeshsameer/LeetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/animeshsameer/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Prefix Sum
@@ -143,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0385-mini-parser](https://github.com/animeshsameer/LeetCode/tree/master/0385-mini-parser) |
 | [0388-longest-absolute-file-path](https://github.com/animeshsameer/LeetCode/tree/master/0388-longest-absolute-file-path) |
 | [0394-decode-string](https://github.com/animeshsameer/LeetCode/tree/master/0394-decode-string) |
+| [0402-remove-k-digits](https://github.com/animeshsameer/LeetCode/tree/master/0402-remove-k-digits) |
 | [2104-sum-of-subarray-ranges](https://github.com/animeshsameer/LeetCode/tree/master/2104-sum-of-subarray-ranges) |
 ## String Matching
 |  |
@@ -194,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0402-remove-k-digits](https://github.com/animeshsameer/LeetCode/tree/master/0402-remove-k-digits) |
 | [2104-sum-of-subarray-ranges](https://github.com/animeshsameer/LeetCode/tree/master/2104-sum-of-subarray-ranges) |
 ## Divide and Conquer
 |  |
