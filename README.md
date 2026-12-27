@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0390-elimination-game](https://github.com/animeshsameer/LeetCode/tree/master/0390-elimination-game) |
 | [0391-perfect-rectangle](https://github.com/animeshsameer/LeetCode/tree/master/0391-perfect-rectangle) |
 | [0398-random-pick-index](https://github.com/animeshsameer/LeetCode/tree/master/0398-random-pick-index) |
+| [0400-nth-digit](https://github.com/animeshsameer/LeetCode/tree/master/0400-nth-digit) |
 | [0672-bulb-switcher-ii](https://github.com/animeshsameer/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/animeshsameer/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3894-traffic-signal-color](https://github.com/animeshsameer/LeetCode/tree/master/3894-traffic-signal-color) |
@@ -219,4 +220,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/animeshsameer/LeetCode/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/animeshsameer/LeetCode/tree/master/3894-traffic-signal-color) |
+## Binary Search
+|  |
+| ------- |
+| [0400-nth-digit](https://github.com/animeshsameer/LeetCode/tree/master/0400-nth-digit) |
 <!---LeetCode Topics End-->
