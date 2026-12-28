@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0384-shuffle-an-array](https://github.com/animeshsameer/LeetCode/tree/master/0384-shuffle-an-array) |
 | [0391-perfect-rectangle](https://github.com/animeshsameer/LeetCode/tree/master/0391-perfect-rectangle) |
 | [0393-utf-8-validation](https://github.com/animeshsameer/LeetCode/tree/master/0393-utf-8-validation) |
+| [0403-frog-jump](https://github.com/animeshsameer/LeetCode/tree/master/0403-frog-jump) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/animeshsameer/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/animeshsameer/LeetCode/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/animeshsameer/LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -122,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0392-is-subsequence](https://github.com/animeshsameer/LeetCode/tree/master/0392-is-subsequence) |
 | [0397-integer-replacement](https://github.com/animeshsameer/LeetCode/tree/master/0397-integer-replacement) |
+| [0403-frog-jump](https://github.com/animeshsameer/LeetCode/tree/master/0403-frog-jump) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/animeshsameer/LeetCode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/animeshsameer/LeetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/animeshsameer/LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
